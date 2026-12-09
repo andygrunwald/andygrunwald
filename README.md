@@ -5,18 +5,18 @@ I am a Software Engineer and Engineering Manager from Germany with a focus on **
 ### 👷 Check out what I'm currently working on
 
 
-- [EngineeringKiosk/awesome-software-engineering-games](https://github.com/EngineeringKiosk/awesome-software-engineering-games) - Games for software engineers that have that certain something extra 👾 🎮 (5 days ago)
-- [EngineeringKiosk/webpage](https://github.com/EngineeringKiosk/webpage) - Landing page hosted on netlify (5 days ago)
+- [EngineeringKiosk/awesome-software-engineering-games](https://github.com/EngineeringKiosk/awesome-software-engineering-games) - Games for software engineers that have that certain something extra 👾 🎮 (6 days ago)
+- [EngineeringKiosk/webpage](https://github.com/EngineeringKiosk/webpage) - Landing page hosted on netlify (6 days ago)
 - [palantir/go-baseapp](https://github.com/palantir/go-baseapp) - A lightweight starting point for Go web servers (4 weeks ago)
-- [palantir/go-githubapp](https://github.com/palantir/go-githubapp) - A simple Go framework for building GitHub Apps (4 weeks ago)
+- [palantir/go-githubapp](https://github.com/palantir/go-githubapp) - A simple Go framework for building GitHub Apps (1 month ago)
 - [EngineeringKiosk/awesome-software-engineering-movies](https://github.com/EngineeringKiosk/awesome-software-engineering-movies) - Movies, documentaries and other related material to watch related to Software Engineering, Open Source, Programming languages and culture (1 month ago)
 
 ### 🔭 Latest releases I've contributed to
 
 
-- [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) ([2026-12-07](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-07), today) - Proxmox VE Helper-Scripts (Community Edition) 
-- [useplunk/plunk](https://github.com/useplunk/plunk) ([v0.19.0](https://github.com/useplunk/plunk/releases/tag/v0.19.0), 4 days ago) - The Open-Source Email Platform
-- [grafana/grafana](https://github.com/grafana/grafana) ([v13.3.2](https://github.com/grafana/grafana/releases/tag/v13.3.2), 2 weeks ago) - The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. 
+- [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) ([2026-12-08](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-08), today) - Proxmox VE Helper-Scripts (Community Edition) 
+- [grafana/grafana](https://github.com/grafana/grafana) ([v13.4.0](https://github.com/grafana/grafana/releases/tag/v13.4.0), 1 day ago) - The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. 
+- [useplunk/plunk](https://github.com/useplunk/plunk) ([v0.19.0](https://github.com/useplunk/plunk/releases/tag/v0.19.0), 5 days ago) - The Open-Source Email Platform
 - [palantir/go-githubapp](https://github.com/palantir/go-githubapp) ([v0.50.0](https://github.com/palantir/go-githubapp/releases/tag/v0.50.0), 3 weeks ago) - A simple Go framework for building GitHub Apps
 - [andygrunwald/heizsaison](https://github.com/andygrunwald/heizsaison) ([v2.1.0](https://github.com/andygrunwald/heizsaison/releases/tag/v2.1.0), 1 month ago) - A price scraper for heating oil from multiple providers and stores the results in a PostgreSQL database
 
