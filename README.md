@@ -5,11 +5,11 @@ I am a Software Engineer and Engineering Manager from Germany with a focus on **
 ### 👷 Check out what I'm currently working on
 
 
-- [EngineeringKiosk/webpage](https://github.com/EngineeringKiosk/webpage) - Landing page hosted on netlify (today)
+- [andygrunwald/your-connection-deserves-a-name](https://github.com/andygrunwald/your-connection-deserves-a-name) - Examples and code to assign a name to your MongoDB, MySQL, NATS, Oracle, PostgreSQL, RabbitMQ, and redis connection. (today)
+- [andygrunwald/andygrunwald.com](https://github.com/andygrunwald/andygrunwald.com) - andygrunwald.com (today)
 - [EngineeringKiosk/awesome-software-engineering-movies](https://github.com/EngineeringKiosk/awesome-software-engineering-movies) - Movies, documentaries and other related material to watch related to Software Engineering, Open Source, Programming languages and culture (today)
+- [andygrunwald/heizsaison](https://github.com/andygrunwald/heizsaison) - A price scraper for heating oil from multiple providers and stores the results in a PostgreSQL database (today)
 - [EngineeringKiosk/GermanTechPodcasts](https://github.com/EngineeringKiosk/GermanTechPodcasts) - A curated list of German Tech Podcasts 🇩🇪 🇦🇹 🇨🇭 (today)
-- [EngineeringKiosk/OSS-Names](https://github.com/EngineeringKiosk/OSS-Names) - The stories of where Open Source projects got their names from. (today)
-- [EngineeringKiosk/awesome-software-engineering-games](https://github.com/EngineeringKiosk/awesome-software-engineering-games) - Games for software engineers that have that certain something extra 👾 🎮 (today)
 
 ### 🔭 Latest releases I've contributed to
 
@@ -23,11 +23,11 @@ I am a Software Engineer and Engineering Manager from Germany with a focus on **
 ### 🔨 Latest Pull Requests I published
 
 
-- [Add a 14-day Renovate cooldown for all dependencies](https://github.com/andygrunwald/go-gerrit/pull/237) on [andygrunwald/go-gerrit](https://github.com/andygrunwald/go-gerrit) (today)
-- [Use Renovate only, with best-practices and a 14-day cooldown](https://github.com/andygrunwald/FOM-LaTeX-Template/pull/313) on [andygrunwald/FOM-LaTeX-Template](https://github.com/andygrunwald/FOM-LaTeX-Template) (today)
-- [Add a 14-day Renovate cooldown for all dependencies](https://github.com/andygrunwald/andygrunwald.com/pull/660) on [andygrunwald/andygrunwald.com](https://github.com/andygrunwald/andygrunwald.com) (today)
-- [Add Gitleaks and Video.js CultRepo documentaries](https://github.com/EngineeringKiosk/awesome-software-engineering-movies/pull/76) on [EngineeringKiosk/awesome-software-engineering-movies](https://github.com/EngineeringKiosk/awesome-software-engineering-movies) (1 month ago)
-- [Upgrade go.yaml.in/yaml/v3 to v4](https://github.com/stretchr/testify/pull/2005) on [stretchr/testify](https://github.com/stretchr/testify) (1 month ago)
+- [Add a 14-day Renovate cooldown for all dependencies](https://github.com/andygrunwald/your-connection-deserves-a-name/pull/271) on [andygrunwald/your-connection-deserves-a-name](https://github.com/andygrunwald/your-connection-deserves-a-name) (today)
+- [Add a 14-day Renovate cooldown for all dependencies](https://github.com/andygrunwald/vdf/pull/88) on [andygrunwald/vdf](https://github.com/andygrunwald/vdf) (today)
+- [Add a 14-day Renovate cooldown for all dependencies](https://github.com/andygrunwald/TrendingGithub/pull/77) on [andygrunwald/TrendingGithub](https://github.com/andygrunwald/TrendingGithub) (today)
+- [Switch Renovate to the best-practices preset](https://github.com/andygrunwald/spaeter/pull/15) on [andygrunwald/spaeter](https://github.com/andygrunwald/spaeter) (today)
+- [Use Renovate best-practices preset with a 14-day cooldown](https://github.com/andygrunwald/heizsaison/pull/58) on [andygrunwald/heizsaison](https://github.com/andygrunwald/heizsaison) (today)
 
 ### 📝 My recent blog posts
 
