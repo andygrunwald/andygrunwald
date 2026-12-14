@@ -5,29 +5,29 @@ I am a Software Engineer and Engineering Manager from Germany with a focus on **
 ### 👷 Check out what I'm currently working on
 
 
-- [andygrunwald/your-connection-deserves-a-name](https://github.com/andygrunwald/your-connection-deserves-a-name) - Examples and code to assign a name to your MongoDB, MySQL, NATS, Oracle, PostgreSQL, RabbitMQ, and redis connection. (today)
-- [andygrunwald/andygrunwald.com](https://github.com/andygrunwald/andygrunwald.com) - andygrunwald.com (today)
-- [EngineeringKiosk/awesome-software-engineering-movies](https://github.com/EngineeringKiosk/awesome-software-engineering-movies) - Movies, documentaries and other related material to watch related to Software Engineering, Open Source, Programming languages and culture (today)
-- [andygrunwald/heizsaison](https://github.com/andygrunwald/heizsaison) - A price scraper for heating oil from multiple providers and stores the results in a PostgreSQL database (today)
-- [EngineeringKiosk/GermanTechPodcasts](https://github.com/EngineeringKiosk/GermanTechPodcasts) - A curated list of German Tech Podcasts 🇩🇪 🇦🇹 🇨🇭 (today)
+- [andygrunwald/chef-grimoire](https://github.com/andygrunwald/chef-grimoire) - Chef cookbook for *Grimoire-Toolset (e.g. MetricsGrimoire or VizGrimoire). Tools to crawl &#43; visualize Software Repositories (1 day ago)
+- [andygrunwald/andygrunwald.com](https://github.com/andygrunwald/andygrunwald.com) - andygrunwald.com (1 day ago)
+- [EngineeringKiosk/awesome-software-engineering-movies](https://github.com/EngineeringKiosk/awesome-software-engineering-movies) - Movies, documentaries and other related material to watch related to Software Engineering, Open Source, Programming languages and culture (1 day ago)
+- [andygrunwald/heizsaison](https://github.com/andygrunwald/heizsaison) - A price scraper for heating oil from multiple providers and stores the results in a PostgreSQL database (1 day ago)
+- [EngineeringKiosk/GermanTechPodcasts](https://github.com/EngineeringKiosk/GermanTechPodcasts) - A curated list of German Tech Podcasts 🇩🇪 🇦🇹 🇨🇭 (1 day ago)
 
 ### 🔭 Latest releases I've contributed to
 
 
-- [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) ([2026-12-12](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-12), today) - Proxmox VE Helper-Scripts (Community Edition) 
-- [useplunk/plunk](https://github.com/useplunk/plunk) ([v0.20.0](https://github.com/useplunk/plunk/releases/tag/v0.20.0), 1 day ago) - The Open-Source Email Platform
-- [grafana/grafana](https://github.com/grafana/grafana) ([v13.4.0](https://github.com/grafana/grafana/releases/tag/v13.4.0), 5 days ago) - The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. 
+- [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) ([2026-12-13](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-13), today) - Proxmox VE Helper-Scripts (Community Edition) 
+- [andygrunwald/vdf](https://github.com/andygrunwald/vdf) ([v2.1.0](https://github.com/andygrunwald/vdf/releases/tag/v2.1.0), 1 day ago) - A Lexer and Parser for Valves Data Format (known as vdf) written in Go
+- [useplunk/plunk](https://github.com/useplunk/plunk) ([v0.20.0](https://github.com/useplunk/plunk/releases/tag/v0.20.0), 2 days ago) - The Open-Source Email Platform
+- [grafana/grafana](https://github.com/grafana/grafana) ([v13.4.0](https://github.com/grafana/grafana/releases/tag/v13.4.0), 6 days ago) - The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. 
 - [palantir/go-githubapp](https://github.com/palantir/go-githubapp) ([v0.50.0](https://github.com/palantir/go-githubapp/releases/tag/v0.50.0), 1 month ago) - A simple Go framework for building GitHub Apps
-- [andygrunwald/heizsaison](https://github.com/andygrunwald/heizsaison) ([v2.1.0](https://github.com/andygrunwald/heizsaison/releases/tag/v2.1.0), 2 months ago) - A price scraper for heating oil from multiple providers and stores the results in a PostgreSQL database
 
 ### 🔨 Latest Pull Requests I published
 
 
-- [Add a 14-day Renovate cooldown for all dependencies](https://github.com/andygrunwald/your-connection-deserves-a-name/pull/271) on [andygrunwald/your-connection-deserves-a-name](https://github.com/andygrunwald/your-connection-deserves-a-name) (today)
-- [Add a 14-day Renovate cooldown for all dependencies](https://github.com/andygrunwald/vdf/pull/88) on [andygrunwald/vdf](https://github.com/andygrunwald/vdf) (today)
-- [Add a 14-day Renovate cooldown for all dependencies](https://github.com/andygrunwald/TrendingGithub/pull/77) on [andygrunwald/TrendingGithub](https://github.com/andygrunwald/TrendingGithub) (today)
-- [Switch Renovate to the best-practices preset](https://github.com/andygrunwald/spaeter/pull/15) on [andygrunwald/spaeter](https://github.com/andygrunwald/spaeter) (today)
-- [Use Renovate best-practices preset with a 14-day cooldown](https://github.com/andygrunwald/heizsaison/pull/58) on [andygrunwald/heizsaison](https://github.com/andygrunwald/heizsaison) (today)
+- [Indent frontmatter with spaces instead of tabs](https://github.com/andygrunwald/andygrunwald.com/pull/661) on [andygrunwald/andygrunwald.com](https://github.com/andygrunwald/andygrunwald.com) (1 day ago)
+- [Document Write and the parsing behavior of v2](https://github.com/andygrunwald/vdf/pull/96) on [andygrunwald/vdf](https://github.com/andygrunwald/vdf) (1 day ago)
+- [Add Write to render a parsed map as VDF text](https://github.com/andygrunwald/vdf/pull/95) on [andygrunwald/vdf](https://github.com/andygrunwald/vdf) (1 day ago)
+- [Parse strictly and like Valve&#39;s KeyValues: bare tokens, conditionals, recursive merge](https://github.com/andygrunwald/vdf/pull/94) on [andygrunwald/vdf](https://github.com/andygrunwald/vdf) (1 day ago)
+- [Report read errors and skip a UTF-8 byte order mark](https://github.com/andygrunwald/vdf/pull/93) on [andygrunwald/vdf](https://github.com/andygrunwald/vdf) (1 day ago)
 
 ### 📝 My recent blog posts
 
