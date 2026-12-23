@@ -5,25 +5,25 @@ I am a Software Engineer and Engineering Manager from Germany with a focus on **
 ### 👷 Check out what I'm currently working on
 
 
-- [andygrunwald/heizsaison](https://github.com/andygrunwald/heizsaison) - A price scraper for heating oil from multiple providers and stores the results in a PostgreSQL database (2 days ago)
-- [andygrunwald/go-trending](https://github.com/andygrunwald/go-trending) - Go library for accessing trending repositories and developers at Github. (3 days ago)
-- [andygrunwald/andygrunwald.com](https://github.com/andygrunwald/andygrunwald.com) - andygrunwald.com (3 days ago)
-- [andygrunwald/your-connection-deserves-a-name](https://github.com/andygrunwald/your-connection-deserves-a-name) - Examples and code to assign a name to your MongoDB, MySQL, NATS, Oracle, PostgreSQL, RabbitMQ, and redis connection. (3 days ago)
-- [andygrunwald/go-gerrit](https://github.com/andygrunwald/go-gerrit) - Go client/library for Gerrit Code Review (3 days ago)
+- [andygrunwald/heizsaison](https://github.com/andygrunwald/heizsaison) - A price scraper for heating oil from multiple providers and stores the results in a PostgreSQL database (3 days ago)
+- [andygrunwald/go-trending](https://github.com/andygrunwald/go-trending) - Go library for accessing trending repositories and developers at Github. (4 days ago)
+- [andygrunwald/andygrunwald.com](https://github.com/andygrunwald/andygrunwald.com) - andygrunwald.com (4 days ago)
+- [andygrunwald/your-connection-deserves-a-name](https://github.com/andygrunwald/your-connection-deserves-a-name) - Examples and code to assign a name to your MongoDB, MySQL, NATS, Oracle, PostgreSQL, RabbitMQ, and redis connection. (4 days ago)
+- [andygrunwald/go-gerrit](https://github.com/andygrunwald/go-gerrit) - Go client/library for Gerrit Code Review (4 days ago)
 
 ### 🔭 Latest releases I've contributed to
 
 
-- [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) ([2026-12-21](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-21), today) - Proxmox VE Helper-Scripts (Community Edition) 
+- [useplunk/plunk](https://github.com/useplunk/plunk) ([v0.21.0](https://github.com/useplunk/plunk/releases/tag/v0.21.0), today) - The Open-Source Email Platform
+- [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) ([2026-12-22](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-22), today) - Proxmox VE Helper-Scripts (Community Edition) 
+- [grafana/grafana](https://github.com/grafana/grafana) ([v13.1.13](https://github.com/grafana/grafana/releases/tag/v13.1.13), 1 day ago) - The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. 
 - [andygrunwald/vdf](https://github.com/andygrunwald/vdf) ([v2.1.0](https://github.com/andygrunwald/vdf/releases/tag/v2.1.0), 1 week ago) - A Lexer and Parser for Valves Data Format (known as vdf) written in Go
-- [useplunk/plunk](https://github.com/useplunk/plunk) ([v0.20.0](https://github.com/useplunk/plunk/releases/tag/v0.20.0), 1 week ago) - The Open-Source Email Platform
-- [grafana/grafana](https://github.com/grafana/grafana) ([v13.4.0](https://github.com/grafana/grafana/releases/tag/v13.4.0), 2 weeks ago) - The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. 
 - [palantir/go-githubapp](https://github.com/palantir/go-githubapp) ([v0.50.0](https://github.com/palantir/go-githubapp/releases/tag/v0.50.0), 1 month ago) - A simple Go framework for building GitHub Apps
 
 ### 🔨 Latest Pull Requests I published
 
 
-- [Freeze PostgreSQL at 18.7 to match production](https://github.com/andygrunwald/heizsaison/pull/61) on [andygrunwald/heizsaison](https://github.com/andygrunwald/heizsaison) (2 days ago)
+- [Freeze PostgreSQL at 18.7 to match production](https://github.com/andygrunwald/heizsaison/pull/61) on [andygrunwald/heizsaison](https://github.com/andygrunwald/heizsaison) (3 days ago)
 - [Indent frontmatter with spaces instead of tabs](https://github.com/andygrunwald/andygrunwald.com/pull/661) on [andygrunwald/andygrunwald.com](https://github.com/andygrunwald/andygrunwald.com) (1 week ago)
 - [Document Write and the parsing behavior of v2](https://github.com/andygrunwald/vdf/pull/96) on [andygrunwald/vdf](https://github.com/andygrunwald/vdf) (1 week ago)
 - [Add Write to render a parsed map as VDF text](https://github.com/andygrunwald/vdf/pull/95) on [andygrunwald/vdf](https://github.com/andygrunwald/vdf) (1 week ago)
