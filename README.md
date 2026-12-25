@@ -5,29 +5,29 @@ I am a Software Engineer and Engineering Manager from Germany with a focus on **
 ### 👷 Check out what I'm currently working on
 
 
-- [EngineeringKiosk/.github](https://github.com/EngineeringKiosk/.github) - @EngineeringKiosk organization (today)
-- [andygrunwald/andygrunwald.com](https://github.com/andygrunwald/andygrunwald.com) - andygrunwald.com (today)
+- [EngineeringKiosk/GermanTechPodcasts](https://github.com/EngineeringKiosk/GermanTechPodcasts) - A curated list of German Tech Podcasts 🇩🇪 🇦🇹 🇨🇭 (today)
 - [andygrunwald/go-jira](https://github.com/andygrunwald/go-jira) - Go client library for Atlassian Jira (today)
+- [sourcectl/webpage](https://github.com/sourcectl/webpage) -  (today)
 - [andygrunwald/heizsaison](https://github.com/andygrunwald/heizsaison) - A price scraper for heating oil from multiple providers and stores the results in a PostgreSQL database (today)
-- [andygrunwald/your-connection-deserves-a-name](https://github.com/andygrunwald/your-connection-deserves-a-name) - Examples and code to assign a name to your MongoDB, MySQL, NATS, Oracle, PostgreSQL, RabbitMQ, and redis connection. (today)
+- [andygrunwald/TrendingGithub](https://github.com/andygrunwald/TrendingGithub) - A twitter bot (@TrendingGithub) to tweet trending repositories and developers from GitHub (1 day ago)
 
 ### 🔭 Latest releases I've contributed to
 
 
-- [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) ([2026-12-23](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-23), today) - Proxmox VE Helper-Scripts (Community Edition) 
-- [useplunk/plunk](https://github.com/useplunk/plunk) ([v0.21.0](https://github.com/useplunk/plunk/releases/tag/v0.21.0), 1 day ago) - The Open-Source Email Platform
-- [grafana/grafana](https://github.com/grafana/grafana) ([v13.1.13](https://github.com/grafana/grafana/releases/tag/v13.1.13), 2 days ago) - The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. 
+- [andygrunwald/go-jira](https://github.com/andygrunwald/go-jira) ([v1.17.2](https://github.com/andygrunwald/go-jira/releases/tag/v1.17.2), today) - Go client library for Atlassian Jira
+- [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) ([2026-12-24](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-24), today) - Proxmox VE Helper-Scripts (Community Edition) 
+- [useplunk/plunk](https://github.com/useplunk/plunk) ([v0.21.0](https://github.com/useplunk/plunk/releases/tag/v0.21.0), 2 days ago) - The Open-Source Email Platform
+- [grafana/grafana](https://github.com/grafana/grafana) ([v13.1.13](https://github.com/grafana/grafana/releases/tag/v13.1.13), 3 days ago) - The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. 
 - [andygrunwald/vdf](https://github.com/andygrunwald/vdf) ([v2.1.0](https://github.com/andygrunwald/vdf/releases/tag/v2.1.0), 1 week ago) - A Lexer and Parser for Valves Data Format (known as vdf) written in Go
-- [palantir/go-githubapp](https://github.com/palantir/go-githubapp) ([v0.50.0](https://github.com/palantir/go-githubapp/releases/tag/v0.50.0), 1 month ago) - A simple Go framework for building GitHub Apps
 
 ### 🔨 Latest Pull Requests I published
 
 
-- [Freeze PostgreSQL at 18.7 to match production](https://github.com/andygrunwald/heizsaison/pull/61) on [andygrunwald/heizsaison](https://github.com/andygrunwald/heizsaison) (4 days ago)
-- [Indent frontmatter with spaces instead of tabs](https://github.com/andygrunwald/andygrunwald.com/pull/661) on [andygrunwald/andygrunwald.com](https://github.com/andygrunwald/andygrunwald.com) (1 week ago)
-- [Document Write and the parsing behavior of v2](https://github.com/andygrunwald/vdf/pull/96) on [andygrunwald/vdf](https://github.com/andygrunwald/vdf) (1 week ago)
-- [Add Write to render a parsed map as VDF text](https://github.com/andygrunwald/vdf/pull/95) on [andygrunwald/vdf](https://github.com/andygrunwald/vdf) (1 week ago)
-- [Parse strictly and like Valve&#39;s KeyValues: bare tokens, conditionals, recursive merge](https://github.com/andygrunwald/vdf/pull/94) on [andygrunwald/vdf](https://github.com/andygrunwald/vdf) (1 week ago)
+- [Allow starting the CI workflow manually](https://github.com/andygrunwald/spaeter/pull/19) on [andygrunwald/spaeter](https://github.com/andygrunwald/spaeter) (today)
+- [Add CI](https://github.com/andygrunwald/things-with-buzzers-websocket/pull/22) on [andygrunwald/things-with-buzzers-websocket](https://github.com/andygrunwald/things-with-buzzers-websocket) (today)
+- [Fix the README examples](https://github.com/andygrunwald/go-gerrit/pull/238) on [andygrunwald/go-gerrit](https://github.com/andygrunwald/go-gerrit) (today)
+- [Allow starting the CI workflow manually](https://github.com/andygrunwald/grafana-dashboard-search-metadata-app-demo/pull/26) on [andygrunwald/grafana-dashboard-search-metadata-app-demo](https://github.com/andygrunwald/grafana-dashboard-search-metadata-app-demo) (today)
+- [v1: Return watchers without an account ID in GetWatchers](https://github.com/andygrunwald/go-jira/pull/787) on [andygrunwald/go-jira](https://github.com/andygrunwald/go-jira) (today)
 
 ### 📝 My recent blog posts
 
